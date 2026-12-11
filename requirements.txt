@@ -1,0 +1,57 @@
+# Core
+streamlit>=1.36
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+python-dotenv>=1.0
+# NLP / metrics
+nltk>=3.8.1
+spacy>=3.7
+sacrebleu>=2.4
+bert-score>=0.3.13
+# Traditional NMT (MarianMT) + local LLM option
+torch>=2.1
+transformers>=4.40
+sentencepiece>=0.1.99
+sacremoses>=0.1.1
+# Gemini API (LLM system)
+google-genai>=1.0
+# Optional: larger benchmark loader (IITB)
+datasets>=2.19
+# Tests
+pytest>=8.0
+
+
+
+
+
+
+
+
+# # Core
+# streamlit==1.68.0
+# pandas==3.1.2
+# numpy==2.5.5
+# matplotlib==3.11.2
+# python-dotenv==1.2.4
+
+# # NLP and evaluation metrics
+# nltk==3.10.4
+# spacy==3.8.21
+# sacrebleu==2.6.0
+# bert-score==0.3.13
+
+# # Machine translation and local LLM
+# torch==2.15.0
+# transformers==5.27.0
+# sentencepiece==0.2.3
+# sacremoses==0.2.0
+
+# # Gemini API
+# google-genai==3.9.0
+
+# # Benchmark dataset loader
+# datasets==5.2.0
+
+# # Automated testing
+# pytest==9.2.0

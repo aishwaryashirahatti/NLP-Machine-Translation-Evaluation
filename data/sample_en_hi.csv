@@ -1,0 +1,41 @@
+id,source,reference,category
+1,The weather is very pleasant today.,आज मौसम बहुत सुहावना है।,daily
+2,I am going to the market to buy vegetables.,मैं सब्ज़ियाँ खरीदने के लिए बाज़ार जा रहा हूँ।,daily
+3,What is your name?,आपका नाम क्या है?,question
+4,She reads a book every night before sleeping.,वह हर रात सोने से पहले एक किताब पढ़ती है।,daily
+5,Please close the door when you leave.,कृपया जाते समय दरवाज़ा बंद कर दें।,instruction
+6,The train to Delhi leaves at six in the morning.,दिल्ली जाने वाली ट्रेन सुबह छह बजे रवाना होती है।,daily
+7,I do not like to drink coffee in the evening.,मुझे शाम को कॉफ़ी पीना पसंद नहीं है।,negation
+8,My brother works as a software engineer in Bengaluru.,मेरा भाई बेंगलुरु में सॉफ़्टवेयर इंजीनियर के रूप में काम करता है।,technology
+9,Education is the most powerful weapon which you can use to change the world.,शिक्षा सबसे शक्तिशाली हथियार है जिसका उपयोग आप दुनिया को बदलने के लिए कर सकते हैं।,complex
+10,Can you tell me how to reach the railway station?,क्या आप मुझे बता सकते हैं कि रेलवे स्टेशन तक कैसे पहुँचा जाए?,question
+11,The government has announced a new scheme for farmers.,सरकार ने किसानों के लिए एक नई योजना की घोषणा की है।,news
+12,Heavy rain is expected in many parts of the country this week.,इस सप्ताह देश के कई हिस्सों में भारी बारिश की संभावना है।,news
+13,The students are preparing for their final examinations.,विद्यार्थी अपनी अंतिम परीक्षाओं की तैयारी कर रहे हैं।,daily
+14,Artificial intelligence is changing the way we live and work.,कृत्रिम बुद्धिमत्ता हमारे जीने और काम करने के तरीके को बदल रही है।,technology
+15,Machine learning models need a large amount of data to learn useful patterns.,मशीन लर्निंग मॉडल को उपयोगी पैटर्न सीखने के लिए बड़ी मात्रा में डेटा की आवश्यकता होती है।,technology
+16,The doctor advised him to take rest for a week.,डॉक्टर ने उसे एक सप्ताह आराम करने की सलाह दी।,daily
+17,We will meet again tomorrow at the library.,हम कल पुस्तकालय में फिर मिलेंगे।,daily
+18,Honesty is the best policy.,ईमानदारी सबसे अच्छी नीति है।,proverb
+19,"He was tired, but he continued to work until the project was finished.","वह थका हुआ था, लेकिन उसने तब तक काम करना जारी रखा जब तक प्रोजेक्ट पूरा नहीं हो गया।",complex
+20,"If it rains tomorrow, we will cancel the picnic.","अगर कल बारिश हुई, तो हम पिकनिक रद्द कर देंगे।",complex
+21,The new smartphone has a better camera and a longer battery life.,नए स्मार्टफ़ोन में बेहतर कैमरा और अधिक बैटरी लाइफ़ है।,technology
+22,Please submit your assignment before the deadline.,कृपया समय सीमा से पहले अपना असाइनमेंट जमा करें।,instruction
+23,India is a country with many languages and cultures.,भारत कई भाषाओं और संस्कृतियों वाला देश है।,daily
+24,I have been learning to play the guitar for two years.,मैं दो साल से गिटार बजाना सीख रहा हूँ।,daily
+25,The company plans to open three new offices next year.,कंपनी अगले साल तीन नए कार्यालय खोलने की योजना बना रही है।,news
+26,Drinking enough water is important for good health.,अच्छे स्वास्थ्य के लिए पर्याप्त पानी पीना महत्वपूर्ण है।,daily
+27,Where did you keep my keys?,तुमने मेरी चाबियाँ कहाँ रखीं?,question
+28,The scientists discovered a new species of frog in the forest.,वैज्ञानिकों ने जंगल में मेंढक की एक नई प्रजाति खोजी।,news
+29,"Although the exam was difficult, most of the students passed.","हालाँकि परीक्षा कठिन थी, फिर भी अधिकांश विद्यार्थी उत्तीर्ण हो गए।",complex
+30,Thank you very much for your help.,आपकी मदद के लिए बहुत-बहुत धन्यवाद।,daily
+31,The museum is closed on Mondays.,संग्रहालय सोमवार को बंद रहता है।,daily
+32,He asked me whether I had finished my homework.,उसने मुझसे पूछा कि क्या मैंने अपना गृहकार्य पूरा कर लिया है।,complex
+33,Climate change is one of the biggest challenges facing humanity today.,जलवायु परिवर्तन आज मानवता के सामने सबसे बड़ी चुनौतियों में से एक है।,news
+34,The bank will not be open on Sunday.,बैंक रविवार को खुला नहीं रहेगा।,negation
+35,My mother cooks delicious food for the whole family every day.,मेरी माँ हर दिन पूरे परिवार के लिए स्वादिष्ट खाना बनाती हैं।,daily
+36,The software update fixes several security problems.,सॉफ़्टवेयर अपडेट कई सुरक्षा समस्याओं को ठीक करता है।,technology
+37,Let us work together to build a better future.,आइए हम एक बेहतर भविष्य बनाने के लिए मिलकर काम करें।,instruction
+38,The match was postponed because of bad weather.,खराब मौसम के कारण मैच स्थगित कर दिया गया।,news
+39,She sings so beautifully that everyone listens quietly.,वह इतना सुंदर गाती है कि सब लोग शांति से सुनते हैं।,complex
+40,"The library has thousands of books on science, history and literature.","पुस्तकालय में विज्ञान, इतिहास और साहित्य पर हज़ारों किताबें हैं।",daily

@@ -1,0 +1,39 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual environments
+.venv/
+venv/
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Generated experiment results
+results/*.csv
+results/*.json
+results/figures/
+
+# Generated LLM files
+data/llm_prompt.txt
+data/llm_outputs.txt
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
